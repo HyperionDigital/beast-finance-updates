@@ -1,7 +1,9 @@
 {
-  "version": "1.0.0",
-  "date": "2026-12-27",
+  "version": "1.0.1",
+  "date": "2026-12-28",
   "notes": [
-    "First release"
+    "Setup suggests a folder outside OneDrive and similar services, so your records stay on your computer.",
+    "If your folder is inside one, a new button in Settings moves it out safely.",
+    "The Obsidian step now says when Obsidian has finished installing."
   ]
 }
