@@ -1,9 +1,8 @@
 {
-  "version": "1.0.1",
-  "date": "2026-12-28",
+  "version": "1.0.2",
+  "date": "2026-12-29",
   "notes": [
-    "Setup suggests a folder outside OneDrive and similar services, so your records stay on your computer.",
-    "If your folder is inside one, a new button in Settings moves it out safely.",
-    "The Obsidian step now says when Obsidian has finished installing."
+    "You can now start again from scratch. In Settings, choose Reset the app to clear your records and settings and go back to setup.",
+    "It shows what will go before you confirm, and your folder goes to the Recycle Bin so you can get it back."
   ]
 }
